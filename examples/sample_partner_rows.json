@@ -1,0 +1,22 @@
+[
+  {
+    "编号": 1,
+    "地区": "North West England",
+    "公司名称": "Example Turf Systems",
+    "公司网址": "https://example.com/turf-systems",
+    "公司类型": "Groundcare dealer",
+    "业务简介": "Fictional dealer with workshop, demonstrations, and regional service coverage.",
+    "评级": "A-",
+    "开发思路": "Verify brand conflicts, then approach the commercial director with a service-led pilot proposal."
+  },
+  {
+    "编号": 2,
+    "地区": "Midlands",
+    "公司名称": "Greenfield Service Partners",
+    "公司网址": "https://example.com/greenfield",
+    "公司类型": "Service partner",
+    "业务简介": "Fictional maintenance provider serving sports and municipal grounds.",
+    "评级": "B+",
+    "开发思路": "Confirm channel appetite and technical capacity before deeper contact research."
+  }
+]

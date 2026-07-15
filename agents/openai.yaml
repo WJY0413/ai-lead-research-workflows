@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Lead Research Workflows"
+  short_description: "Source-backed lead discovery and background research"
+  default_prompt: "Use $ai-lead-research-workflows to build a source-backed lead shortlist and research the best first-wave targets."
